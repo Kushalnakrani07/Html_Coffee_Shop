@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f5f0e6;
+    /* light cream */
+    color: #4b2e2b;
+    /* dark coffee brown */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #3e2723;
+    /* dark roast */
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header div:first-child {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header a {
+    color: #f5deb3;
+    /* latte color */
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+header a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #d7a86e;
+}
+
+/* Main Sections */
+main {
+    padding: 40px 60px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+/* Welcome Section */
+.s1{
+background-image: url(coffe.jpeg);
+background-position: center;
+background-repeat:  no-repeat;
+
+    padding: 120px 20px;
+    color: white;
+    text-align: center;
+    position: relative;
+
+}
+section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+button {
+    display: block;
+     margin: 20px auto;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #6f4e37;
+    /* coffee brown */
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    align-self: center;
+}
+
+button:hover {
+    background-color: #4b2e2b;
+}
+
+/* About Section */
+aside {
+    background-color: #e6d3c4;
+    /* soft mocha */
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid #6f4e37;
+    border-radius: 5px;
+}
+
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #6f4e37;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #d7a86e;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f0e2d4;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723;
+    color: #f5deb3;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
